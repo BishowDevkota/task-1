@@ -152,34 +152,36 @@ export default async function HomePage() {
               {
                 name: "electronics",
                 label: "Electronics",
-                emoji: "⚡",
+                icon: ArrowRight, // Lucide icon for example, replace with a more suitable one if desired
                 desc: "Cutting-edge tech",
               },
               {
                 name: "jewelery",
                 label: "Jewellery",
-                emoji: "💎",
+                icon: Star, // Lucide icon for example, replace with a more suitable one if desired
                 desc: "Fine accessories",
               },
               {
                 name: "men's clothing",
                 label: "Men's Wear",
-                emoji: "🧥",
+                icon: ShieldCheck, // Lucide icon for example, replace with a more suitable one if desired
                 desc: "Refined style",
               },
               {
                 name: "women's clothing",
                 label: "Women's Wear",
-                emoji: "👗",
+                icon: RefreshCw, // Lucide icon for example, replace with a more suitable one if desired
                 desc: "Elegant fashion",
               },
-            ].map(({ name, label, emoji, desc }) => (
+            ].map(({ name, label, icon: Icon, desc }) => (
               <Link
                 key={name}
                 href={`/products?category=${encodeURIComponent(name)}`}
                 className="group relative bg-ink-900 border border-ink-800 p-8 hover:border-gold transition-colors duration-300 text-center"
               >
-                <div className="text-4xl mb-4">{emoji}</div>
+                <div className="flex items-center justify-center mb-4">
+                  <Icon size={36} className="text-gold" />
+                </div>
                 <p className="text-cream font-medium mb-1">{label}</p>
                 <p className="text-ink-500 text-xs">{desc}</p>
                 <div className="absolute bottom-0 left-0 h-px w-0 bg-gold group-hover:w-full transition-all duration-300" />
