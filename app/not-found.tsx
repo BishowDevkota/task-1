@@ -12,7 +12,7 @@ export default function NotFound() {
           Not Found
         </h1>
         <p className="text-ink-500 text-sm max-w-xs mx-auto mb-10">
-          The page you're looking for doesn't exist or has been moved.
+          The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
         <Link
           href="/"
